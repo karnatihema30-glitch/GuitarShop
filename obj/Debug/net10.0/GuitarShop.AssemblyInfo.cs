@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("GuitarShop")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+801343f8b222fed60b25bb6e60c89280e95a13c7")]
 [assembly: System.Reflection.AssemblyProductAttribute("GuitarShop")]
 [assembly: System.Reflection.AssemblyTitleAttribute("GuitarShop")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
